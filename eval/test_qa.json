@@ -1,0 +1,110 @@
+[
+  {
+    "id": "qa-01",
+    "question": "What documents do I need to open a business account?",
+    "reference_answer": "A certificate of incorporation and the tax identification number of the registered entity, plus a government-issued photo ID, address, and email.",
+    "expected_source": "account_management"
+  },
+  {
+    "id": "qa-02",
+    "question": "How long do I have to reopen an account I closed myself?",
+    "reference_answer": "You can reopen a voluntarily closed account within 90 days by contacting support and completing identity re-verification; after that you must register a new account.",
+    "expected_source": "account_management"
+  },
+  {
+    "id": "qa-03",
+    "question": "How many bank accounts and cards can I link to my profile?",
+    "reference_answer": "Up to 5 bank accounts and 10 debit or credit cards per profile.",
+    "expected_source": "account_management"
+  },
+  {
+    "id": "qa-04",
+    "question": "What is the maximum amount a verified personal account can send in a single transaction?",
+    "reference_answer": "$10,000 per single transaction, and up to $25,000 per rolling 30-day period.",
+    "expected_source": "payments_and_transfers"
+  },
+  {
+    "id": "qa-05",
+    "question": "How long does an instant withdrawal take and what does it cost?",
+    "reference_answer": "An instant withdrawal completes within about 30 minutes for a 1.5% fee.",
+    "expected_source": "payments_and_transfers"
+  },
+  {
+    "id": "qa-06",
+    "question": "What happens to a pending transfer if the recipient never accepts it?",
+    "reference_answer": "It is automatically cancelled and refunded after 30 days if not claimed.",
+    "expected_source": "payments_and_transfers"
+  },
+  {
+    "id": "qa-07",
+    "question": "How many days do I have to file a dispute after a transaction?",
+    "reference_answer": "180 days from the transaction date.",
+    "expected_source": "disputes_and_chargebacks"
+  },
+  {
+    "id": "qa-08",
+    "question": "What fee is applied when a chargeback is filed against a seller?",
+    "reference_answer": "A $20 chargeback processing fee, applied regardless of outcome.",
+    "expected_source": "disputes_and_chargebacks"
+  },
+  {
+    "id": "qa-09",
+    "question": "How long does the resolution team take to decide a standard dispute?",
+    "reference_answer": "14 business days for standard disputes, or up to 30 business days for cases needing additional documentation.",
+    "expected_source": "disputes_and_chargebacks"
+  },
+  {
+    "id": "qa-10",
+    "question": "Why is an authenticator app recommended over SMS for two-factor authentication?",
+    "reference_answer": "Because SMS codes are vulnerable to SIM-swap attacks.",
+    "expected_source": "security_and_fraud"
+  },
+  {
+    "id": "qa-11",
+    "question": "Within how many days must I report an unauthorized transaction to get full zero-liability protection?",
+    "reference_answer": "Within 60 days of the statement date.",
+    "expected_source": "security_and_fraud"
+  },
+  {
+    "id": "qa-12",
+    "question": "How long does account recovery review typically take?",
+    "reference_answer": "24-48 hours, during which outgoing transfers are temporarily blocked.",
+    "expected_source": "security_and_fraud"
+  },
+  {
+    "id": "qa-13",
+    "question": "What fee applies when funding a payment with a credit card?",
+    "reference_answer": "2.9% plus $0.30.",
+    "expected_source": "fees_and_limits"
+  },
+  {
+    "id": "qa-14",
+    "question": "When does an account start incurring an inactivity fee?",
+    "reference_answer": "After 12 consecutive months of no login activity with a positive balance, incurring a $5 monthly inactivity fee.",
+    "expected_source": "fees_and_limits"
+  },
+  {
+    "id": "qa-15",
+    "question": "What discounted processing fee can verified nonprofits get?",
+    "reference_answer": "2.2% plus $0.30, after submitting proof of nonprofit status.",
+    "expected_source": "fees_and_limits"
+  },
+  {
+    "id": "qa-16",
+    "question": "How long is an API access token valid before it must be refreshed?",
+    "reference_answer": "8 hours.",
+    "expected_source": "api_integration_faq"
+  },
+  {
+    "id": "qa-17",
+    "question": "What is the standard API rate limit?",
+    "reference_answer": "100 requests per minute per client ID; exceeding it returns a 429 Too Many Requests response.",
+    "expected_source": "api_integration_faq"
+  },
+  {
+    "id": "qa-18",
+    "question": "How are webhook payloads verified as authentic?",
+    "reference_answer": "They are signed with an HMAC-SHA256 signature in the X-Signature header.",
+    "expected_source": "api_integration_faq"
+  }
+]

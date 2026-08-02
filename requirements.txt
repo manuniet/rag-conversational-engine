@@ -1,0 +1,17 @@
+torch
+transformers>=4.46
+accelerate
+sentence-transformers
+faiss-cpu
+huggingface-hub
+safetensors
+numpy
+pandas
+sacrebleu
+rouge-score
+bert-score
+nltk
+python-dotenv
+streamlit
+tqdm
+pytest
